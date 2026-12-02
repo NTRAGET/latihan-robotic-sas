@@ -1,13 +1,13 @@
 
 data_nasabah = {
     "123456": {
-        "nama": "Budi Santoso",
+        "nama": "Burhan",
         "pin": 1111,
         "saldo": 1500000,
         "mutasi": []
     },
     "654321": {
-        "nama": "Siti Aminah",
+        "nama": "Kelink",
         "pin": 2222,
         "saldo": 500000,
         "mutasi": []
