@@ -14,7 +14,6 @@ def tutup_jendela():
     cv2.waitKey(1)
 
 
-# (nama, warna_kotak_bgr, [(h_min, s_min, v_min, h_max, s_max, v_max), ...])
 WARNA = [
     ("Merah", (0, 0, 255), [(0, 100, 70, 10, 255, 255), (170, 100, 70, 179, 255, 255)]),
     ("Hijau", (0, 255, 0), [(36, 80, 70, 85, 255, 255)]),
