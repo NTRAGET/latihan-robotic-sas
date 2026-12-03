@@ -34,7 +34,6 @@ WARNA_BGR = {
 }
 
 def buat_mask_warna(hsv, nama_warna):
-    """Gabungkan semua range milik satu warna jadi satu mask."""
     mask_total = None
     for lower, upper in RENTANG_WARNA[nama_warna]:
         m = cv2.inRange(hsv, lower, upper)
