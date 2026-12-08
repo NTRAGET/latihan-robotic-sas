@@ -133,5 +133,3 @@ sepatu2 = sepatu("adidi", 123)
 
 print (sepatu1)
 print (sepatu1 + sepatu2)
-
-        

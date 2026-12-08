@@ -60,8 +60,8 @@ class Band(Penyanyi):
 # ===== PROGRAM UTAMA =====
 Penyanyi.sapaPenonton()         # static method
 
-solo1 = PenyanyiSolo("Drake", "Hip-Hop", 5000)
-band1 = Band("Wave to Earth", "Indie Rock", 8000, 3)
+solo1 = PenyanyiSolo("Penyanyi 1", "Pop", 5000)
+band1 = Band("Band 1", "Rock", 8000, 3)
 
 solo1.tampil()                  # polymorphism
 band1.tampil()

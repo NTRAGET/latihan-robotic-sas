@@ -110,7 +110,7 @@ def tarik_tunai():
         riwayat.append("Tarik tunai  : - " + format_rupiah(jumlah))
         print("Penarikan berhasil!")
         cek_saldo()
-
+    
 
 # Fungsi untuk menampilkan semua riwayat transaksi
 def lihat_mutasi():
